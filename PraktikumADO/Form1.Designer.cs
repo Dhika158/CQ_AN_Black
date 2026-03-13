@@ -36,6 +36,7 @@
             this.textBox1 = new System.Windows.Forms.TextBox();
             this.btnHitungDosen = new System.Windows.Forms.Button();
             this.btnUpdateMk = new System.Windows.Forms.Button();
+            this.btnInsertProgramStudi = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // btnConncet
@@ -116,11 +117,22 @@
             this.btnUpdateMk.UseVisualStyleBackColor = true;
             this.btnUpdateMk.Click += new System.EventHandler(this.btnUpdateMK_Click);
             // 
+            // btnInsertProgramStudi
+            // 
+            this.btnInsertProgramStudi.Location = new System.Drawing.Point(540, 391);
+            this.btnInsertProgramStudi.Name = "btnInsertProgramStudi";
+            this.btnInsertProgramStudi.Size = new System.Drawing.Size(173, 32);
+            this.btnInsertProgramStudi.TabIndex = 8;
+            this.btnInsertProgramStudi.Text = "InsertProgram Studi";
+            this.btnInsertProgramStudi.UseVisualStyleBackColor = true;
+            this.btnInsertProgramStudi.Click += new System.EventHandler(this.btnInsertProgramStudi_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.btnInsertProgramStudi);
             this.Controls.Add(this.btnUpdateMk);
             this.Controls.Add(this.btnHitungDosen);
             this.Controls.Add(this.textBox1);
@@ -147,6 +159,7 @@
         private System.Windows.Forms.TextBox textBox1;
         private System.Windows.Forms.Button btnHitungDosen;
         private System.Windows.Forms.Button btnUpdateMk;
+        private System.Windows.Forms.Button btnInsertProgramStudi;
     }
 }
 

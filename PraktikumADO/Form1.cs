@@ -153,5 +153,10 @@ namespace PraktikumADO
                 MessageBox.Show(ex.Message);
             }
         }
+
+        private void btnInsertProgramStudi_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

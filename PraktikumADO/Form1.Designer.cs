@@ -35,6 +35,7 @@
             this.txtHasil = new System.Windows.Forms.Label();
             this.textBox1 = new System.Windows.Forms.TextBox();
             this.btnHitungDosen = new System.Windows.Forms.Button();
+            this.btnUpdateMk = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // btnConncet
@@ -105,11 +106,22 @@
             this.btnHitungDosen.UseVisualStyleBackColor = true;
             this.btnHitungDosen.Click += new System.EventHandler(this.btnHitungDosen_Click);
             // 
+            // btnUpdateMk
+            // 
+            this.btnUpdateMk.Location = new System.Drawing.Point(348, 391);
+            this.btnUpdateMk.Name = "btnUpdateMk";
+            this.btnUpdateMk.Size = new System.Drawing.Size(121, 32);
+            this.btnUpdateMk.TabIndex = 7;
+            this.btnUpdateMk.Text = "UpdateMK";
+            this.btnUpdateMk.UseVisualStyleBackColor = true;
+            this.btnUpdateMk.Click += new System.EventHandler(this.btnUpdateMK_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.btnUpdateMk);
             this.Controls.Add(this.btnHitungDosen);
             this.Controls.Add(this.textBox1);
             this.Controls.Add(this.txtHasil);
@@ -134,6 +146,7 @@
         private System.Windows.Forms.Label txtHasil;
         private System.Windows.Forms.TextBox textBox1;
         private System.Windows.Forms.Button btnHitungDosen;
+        private System.Windows.Forms.Button btnUpdateMk;
     }
 }
 
